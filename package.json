@@ -25,7 +25,7 @@
         "windy.com",
         "plugins"
     ],
-    "author": "Medo",
+    "author": "Medo Arafa",
     "license": "ISC",
     "homepage": "https://docs.windy-plugins.com/",
     "dependencies": {
