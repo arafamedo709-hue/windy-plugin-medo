@@ -7,7 +7,7 @@ const config: ExternalPluginConfig = {
     title: 'السحب والمطر بالأرقام',
     description:
         'تحدد مكانك الحالي وتعرض أرقام السحب الكلية والعالية والمتوسطة والمنخفضة والمطر من ECMWF IFS HRES 9KM.',
-    author: 'Medo',
+    author: 'Medo Arafa',
     desktopUI: 'rhpane',
     mobileUI: 'fullscreen',
     routerPath: '/medo-clouds-rain',
